@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PayMongo QR PH Test</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 40px;
+        }
+        img {
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Scan to Pay (Enter ₱1)</h2>
+
+<img src="{{ url_for('static', filename='qr.png') }}" alt="QR Code">
+
+<p>
+    📱 Scan using GCash / Maya <br>
+    💰 Enter amount: <b>₱1.00</b>
+</p>
+
+<p>Status will appear in server console when paid.</p>
+
+</body>
+</html>
